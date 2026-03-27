@@ -1,0 +1,11 @@
+Resume -Energy Optimization Project – Analyzed household appliance-level electricity consumption using Python/Power BI, identified top cost drivers, and recommended behavioral changes to reduce energy costs by ~25%. Developed interactive dashboard and monthly cost forecast model.
+
+✅ Insights You Can Generate:
+
+AC + Refrigerator account for ~85% of the energy bill
+
+Reducing AC use by 2 hours/day can save ₹525/month
+
+Microwave, Iron, and Pump contribute minimally, but efficient scheduling can help
+
+Geyser is a significant cost center for short usage—suggest using a timer or solar alternative
